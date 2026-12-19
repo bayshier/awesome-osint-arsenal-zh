@@ -876,6 +876,7 @@ proxychains4 curl http://example.onion
 | **Wfuzz** | Web 模糊测试工具 | `pip install wfuzz` |
 | **ParamSpider** | 从网页存档发现参数 | `pip install paramspider` |
 | **WebHack** | Web 黑客工具包 | `git clone https://github.com/yan4ikyt/webhack` |
+| **es-chromium** | 在线 DOM XSS 扫描，仅用于你拥有或获授权测试的页面 | [eyalsec.com/tools/es-chromium](https://eyalsec.com/tools/es-chromium) |
 
 ---
 
